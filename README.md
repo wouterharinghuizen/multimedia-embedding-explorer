@@ -39,7 +39,7 @@ HDF5 next to a pickled dataframe of metadata:
 |---|---|
 | `dataloading_CUB.py` | CUB-200-2011 birds |
 | `dataloading_funda.py` | Funda housing ads (Dutch real estate) |
-| `dataloading_openI.py` | Open-i chest X-rays with radiology report terms |
+| `dataloading_openI.py` | Open-i chest X-rays |
 | `dataloading_similarPaintings.py` | Paintings with artist labels |
 
 The datasets themselves are not included; download them from their original sources.
